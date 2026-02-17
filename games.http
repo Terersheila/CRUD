@@ -1,0 +1,29 @@
+GET http://localhost:5290/games
+
+###
+GET http://localhost:5290/games/1
+
+###
+POST http://localhost:5290/games
+Content-Type: application/json
+
+{
+    "name": "Auto Runners",
+    "genre": "Adventure",
+    "price": 49.99,
+    "releaseDate": "2024-06-15T00:00:00"
+}
+
+###
+PUT http://localhost:5290/games/1
+Content-Type: application/json
+
+{
+    "name": "Duo Street Chaser",
+    "genre": "Racing",
+    "price": 59.99,
+    "releaseDate": "2024-05-20T00:00:00"
+}
+
+###
+DELETE http://localhost:5290/games/1
